@@ -14,4 +14,4 @@ JavaScript.
 HTML, CSS, JavaScript, LocalStorage 
 
 ## Author 
-Developed by Tejas D. Panchbhai
+Developed by Tejas D. Panchbhai# student-dashboard
