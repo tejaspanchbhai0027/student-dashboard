@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎓 Student Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="dashboard">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <h2>📚 Portal</h2>
+      <a id="tabHome" class="active">🏠 Home</a>
+      <a id="tabMarks">🧮 Marks Entry</a>
+      <a id="tabRecords">📜 Records</a>
+      <button id="logoutBtn" class="logout">🚪 Logout</button>
+    </aside>
+
+    <!-- Mobile Menu Button -->
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <!-- Main Content -->
+    <main class="content">
+      <section id="home">
+        <h2 id="welcomeText">Welcome, Student!</h2>
+        <p>Welcome to your student dashboard! Here you can manage marks and view records easily.</p>
+      </section>
+
+      <section id="marks" style="display:none;">
+        <h2>Enter Marks</h2>
+        <form id="marksForm">
+          <input type="text" id="subject" placeholder="Enter Subject" required>
+          <input type="number" id="marksInput" placeholder="Enter Marks (0–100)" required>
+          <button type="submit">Add</button>
+        </form>
+
+        <ul id="marksList"></ul>
+
+        <div class="results">
+          <p id="total">Total: 0</p>
+          <p id="average">Average: 0</p>
+          <p id="percentage">Percentage: 0%</p>
+          <p id="feedback">Feedback: -</p>
+        </div>
+        <button onclick="saveRecord()">💾 Save Record</button>
+      </section>
+
+      <section id="records" style="display:none;">
+        <h2>📜 Previous Records</h2>
+        <table id="recordsTable"></table>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

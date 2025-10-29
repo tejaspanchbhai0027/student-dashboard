@@ -1,0 +1,180 @@
+/* ==========================
+   GENERAL STYLES
+========================== */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f5f8ff;
+  margin: 0;
+  color: #333;
+}
+
+/* ==========================
+   DASHBOARD LAYOUT
+========================== */
+.dashboard {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #007bff;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  transition: transform 0.3s ease;
+  z-index: 1000; /* keep under menu button */
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.sidebar a,
+.sidebar button {
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin: 5px 0;
+  cursor: pointer;
+  display: block;
+  background: transparent;
+  border: none;
+  text-align: left;
+  font-size: 1rem;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+  background: #0056b3;
+}
+
+.logout {
+  margin-top: auto;
+  background: #dc3545;
+}
+.logout:hover {
+  background: #b02a37;
+}
+
+/* Menu Button (Mobile Only) */
+.menu-btn {
+  display: none;
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  background: #007bff;
+  color: white;
+  border: none;
+  font-size: 1.5rem;
+  border-radius: 6px;
+  padding: 8px 12px;
+  z-index: 2000; /* ⬅️ higher than sidebar */
+  cursor: pointer;
+}
+
+/* Content Area */
+.content {
+  margin-left: 240px;
+  padding: 20px;
+  width: 100%;
+  overflow-y: auto;
+}
+
+.content section {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+@media (max-width: 768px) {
+  .sidebar {
+    transform: translateX(-100%);
+  }
+  .sidebar.show {
+    transform: translateX(0);
+  }
+  .menu-btn {
+    display: block;
+  }
+  .content {
+    margin-left: 0;
+    padding-top: 60px;
+  }
+}
+
+/* ==========================
+   AUTHENTICATION PAGES
+========================== */
+.auth-container {
+  width: 100%;
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.auth-container h2 {
+  color: #007bff;
+  margin-bottom: 25px;
+}
+
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-container input {
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.auth-container button {
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.auth-container button:hover {
+  background: #0056b3;
+}
+
+.auth-container p {
+  margin-top: 20px;
+  color: #555;
+}
+
+.auth-container a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-container a:hover {
+  text-decoration: underline;
+}
